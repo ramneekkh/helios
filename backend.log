@@ -1,0 +1,134 @@
+/Users/ramneekkhurana/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+INFO:     Started server process [45881]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62949 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62956 - "POST /api/reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62956 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62956 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62956 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62956 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63309 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63309 - "GET /js/views/prospectView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63310 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63310 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63310 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63323 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63323 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63323 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63324 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63324 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63342 - "GET /js/app.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63342 - "GET /js/views/prospectView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63324 - "GET /js/views/onboardingView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63346 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63345 - "GET /js/views/monitoringView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63324 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63357 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63520 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63520 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63520 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63520 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63520 - "GET /data/Maha%20Vajiralongkorn_HELIOS%20Prospect%20Preapproval%20Report_1.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63521 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63798 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63799 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63798 - "GET /js/views/prospectView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63799 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63799 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63799 - "GET /data/Maha%20Vajiralongkorn_HELIOS%20Prospect%20Preapproval%20Report_1.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63828 - "POST /api/agents/search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63828 - "POST /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63828 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63828 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63828 - "GET /data/Prospect1_Dashboard.json HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63875 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63875 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63875 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63875 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63876 - "POST /api/prospects/1/move HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63876 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63876 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63903 - "POST /api/prospects/1/move HTTP/1.1" 200 OK
+/Users/ramneekkhurana/Library/Python/3.9/lib/python/site-packages/google/auth/_default.py:76: UserWarning: Your application has authenticated using end user credentials from Google Cloud SDK without a quota project. You might receive a "quota exceeded" or "API not enabled" error. See the following page for troubleshooting: https://cloud.google.com/docs/authentication/adc-troubleshooting/user-creds. 
+  warnings.warn(_CLOUD_SDK_CREDENTIALS_WARNING)
+Error loading banjos: [Errno 2] No such file or directory: '/Users/ramneekkhurana/HELIOS/backend/../Banjo_Yamauchi_combined_onboarding_report.json'
+INFO:     127.0.0.1:63903 - "POST /api/agents/evaluate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63903 - "GET /data/Banjo_Dashboard_Enhanced.json HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63903 - "POST /api/prospects/1/move HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64066 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64066 - "GET /js/views/prospectView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64067 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64066 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64066 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64066 - "POST /api/reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64066 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64066 - "GET /js/views/prospectView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64066 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64066 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64071 - "POST /api/agents/search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64071 - "POST /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64071 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64071 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64082 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64184 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64184 - "GET /js/views/prospectView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64184 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64184 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64245 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64246 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64245 - "GET /js/views/prospectView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64245 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64245 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64245 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64245 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64245 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64296 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64297 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64296 - "GET /js/views/prospectView.js?v=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64296 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64296 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "POST /api/prospects/1/move HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64307 - "POST /api/prospects/1/move HTTP/1.1" 200 OK
+Error loading banjos: [Errno 2] No such file or directory: '/Users/ramneekkhurana/HELIOS/backend/../Banjo_Yamauchi_combined_onboarding_report.json'
+INFO:     127.0.0.1:64307 - "POST /api/agents/evaluate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64307 - "POST /api/prospects/1/move HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64311 - "GET /data/Onboarding_RFI_questions_1.json HTTP/1.1" 304 Not Modified
+Extraction Error (Failing over to smart local parse): 403 Request had insufficient authentication scopes. [reason: "ACCESS_TOKEN_SCOPE_INSUFFICIENT"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+INFO:     127.0.0.1:64326 - "POST /api/prospects/extract-rfi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64332 - "POST /api/prospects/1/move HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64332 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64332 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64332 - "GET /data/Banjo_Yamauchi_combined_onboarding_report.json HTTP/1.1" 304 Not Modified
+Extraction Error (Failing over to smart local parse): 403 Request had insufficient authentication scopes. [reason: "ACCESS_TOKEN_SCOPE_INSUFFICIENT"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+INFO:     127.0.0.1:64343 - "POST /api/prospects/extract-rfi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64349 - "GET /data/Ongoing_RFI_decision_STR_1.json HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64355 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64355 - "GET /js/views/prospectView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64356 - "GET /js/views/leadsView.js?v=20 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64356 - "GET /api/prospects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64356 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64365 - "GET /data/Maha%20Vajiralongkorn_HELIOS%20Prospect%20Preapproval%20Report_1.json HTTP/1.1" 304 Not Modified

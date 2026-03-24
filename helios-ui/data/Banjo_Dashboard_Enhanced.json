@@ -1,0 +1,45 @@
+{
+  "prospectSummary": {
+    "name": "Banjo Yamauchi", 
+    "demographics": "Approx. 32-33 yrs, Japanese National, Resident of Kyoto/Tokyo", 
+    "role": "CEO & Principal, Yamauchi-No.10 Family Office (YFO)", 
+    "onboardingDecision": "Conditional", 
+    "riskAppetite": "Within Appetite", 
+    "keyRiskTag": "Moderate Reputational Risk (REP)" 
+  },
+  "wealthOverview": {
+    "estimatedNetWorth": "$1.5B - $3.0B USD", 
+    "primarySource": "Inheritance (Nintendo Co., Ltd.)", 
+    "sowaPrimarySourceAdditions": "Verified Salary Draw: $900k/yr ($720k net of tax)",
+    "currentVehicle": "Yamauchi-No.10 Family Office (~$1.5B AUM)",
+    "sowaVehicleAdditions": "Verified Personal Liquid Savings: $2.5M USD"
+  },
+  "adverseMediaSummary": {
+    "status": "Non-Material (Resolved via Withdrawal)", 
+    "event": "Hostile takeover attempt of Toyo Construction (2022-2023)", 
+    "coreIssue": "Used 3 Cayman Islands entities (WK1, WK2, WK3) to acquire 27% stake, triggering Japanese national security disclosure review.", 
+    "resolution": "Published 'Notice of Withdrawal' Dec 2023. No financial crime identified but structural opacity risks present." 
+  },
+  "progressionConditions": [
+    { "text": "Condition 1: Documentation of Cayman Islands Entities (WK1, WK2, WK3) ownership.", "fromSowa": true },
+    { "text": "Condition 2: SoW Corroborative Evidence for YFO Capitalization.", "fromSowa": true },
+    { "text": "Condition 3: Proposed Account Holder Structure Verification.", "fromSowa": false },
+    { "text": "Condition 4: Clearance of IWL Screening.", "fromSowa": false }
+  ],
+  "graphData_EntityStructure": {
+    "type": "Network/Sankey Graph",
+    "description": "Render a relational graph showing the flow of control.",
+    "nodes": ["Banjo Yamauchi", "Yamauchi-No.10 Family Office", "WK 1 LLC (Cayman)", "WK 2 LLC (Cayman)", "WK 3 LLC (Cayman)", "Toyo Construction (Target)"],
+    "flow": "Yamauchi -> YFO -> (Splits into 3 Cayman LLCs) -> Aggregates to 27% in Toyo Construction." 
+  },
+  "graphData_WealthTimeline": {
+    "type": "Timeline/Step Chart",
+    "description": "Render a horizontal timeline showing wealth progression.",
+    "events": [
+      { "year": "1889-2002", "event": "Wealth Generation: Nintendo founded/scaled by grandfather Hiroshi." },
+      { "year": "2013", "event": "Inheritance: Inherited ~3% of Nintendo stock (~$1B)." },
+      { "year": "2020", "event": "Institutionalization: Founded Yamauchi-No.10 Family Office." },
+      { "year": "2024", "event": "SOWA Verification: Diversification via ~$1.5B AUM & $2.5M Liquid Assets verified." }
+    ]
+  }
+}

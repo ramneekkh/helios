@@ -1,0 +1,4 @@
+::1 - - [23/Mar/2026 08:54:17] code 404, message File not found
+::1 - - [23/Mar/2026 08:54:17] "GET /login HTTP/1.1" 404 -
+::1 - - [24/Mar/2026 08:10:15] code 404, message File not found
+::1 - - [24/Mar/2026 08:10:15] "GET /login HTTP/1.1" 404 -

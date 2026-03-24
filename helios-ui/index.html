@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HELIOS Surveillance Platform</title>
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="layout-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i data-lucide="shield-check" class="logo-icon"></i>
+                    <span>HELIOS <span class="logo-highlight">Risk.AI</span></span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <!-- Navigation links trigger javascript route changes -->
+                <a href="#" class="nav-item active" data-target="prospect">
+                    <i data-lucide="search"></i>
+                    <span>Prospects</span>
+                </a>
+                <a href="#" class="nav-item" data-target="onboarding">
+                    <i data-lucide="user-plus"></i>
+                    <span>Onboarding</span>
+                </a>
+                <a href="#" class="nav-item" data-target="monitoring">
+                    <i data-lucide="activity"></i>
+                    <span>Ongoing Monitoring</span>
+                </a>
+                <a href="#" class="nav-item" data-target="leads">
+                    <i data-lucide="target"></i>
+                    <span>Leads Generation</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">RM</div>
+                    <div class="user-info">
+                        <span class="name">Jane Doe</span>
+                        <span class="role">Relationship Manager</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Workspace Area -->
+        <main class="main-content">
+            <header class="top-header glass-panel">
+                <h1 id="page-title">Prospect Identification</h1>
+                <div class="header-actions" style="display:flex; align-items:center; gap: 1.5rem;">
+                    <button onclick="fetch('http://localhost:8081/api/reset', {method: 'POST'}).then(() => window.location.reload());" title="Restart Applications / Clear State" style="background: rgba(255,255,255,0.05); border: 1px solid var(--border-light); color: var(--text-primary); padding: 6px 12px; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 6px; font-size: 0.85rem; transition: all 0.2s; font-family: inherit;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='rgba(255,255,255,0.05)'">
+                        <i data-lucide="refresh-cw" style="width:14px; color: var(--accent-primary);"></i> Restart 
+                    </button>
+                    <div class="system-status">
+                        <span class="status-indicator online"></span>
+                        <span class="status-text">AI Agents Online</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-area" id="app-content">
+                <!-- Dynamic content will be injected here by app.js -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Application Logic -->
+    <script type="module" src="js/app.js?v=20"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

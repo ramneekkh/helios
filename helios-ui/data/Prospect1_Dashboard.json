@@ -1,0 +1,42 @@
+{
+  "prospectSummary": {
+    "name": "Banjo Yamauchi", 
+    "demographics": "Approx. 32-33 yrs, Japanese National, Resident of Kyoto/Tokyo", 
+    "role": "CEO & Principal, Yamauchi-No.10 Family Office (YFO)", 
+    "onboardingDecision": "Conditional", 
+    "riskAppetite": "Within Appetite", 
+    "keyRiskTag": "Moderate Reputational Risk (REP)" 
+  },
+  "wealthOverview": {
+    "estimatedNetWorth": "$1.5B - $3.0B USD", 
+    "primarySource": "Generational Wealth / Inheritance (Nintendo Co., Ltd.)", 
+    "currentVehicle": "Yamauchi-No.10 Family Office (~$1.5B AUM)" 
+  },
+  "adverseMediaSummary": {
+    "status": "Non-Material (Resolved via Market Exit)", 
+    "event": "Hostile takeover attempt of Toyo Construction (2022-2023)", 
+    "coreIssue": "Used 3 Cayman Islands entities to acquire 27% stake, temporarily bypassing Japan's 10% national security disclosure threshold", 
+    "resolution": "YFO withdrew bid and tendered shares to a third party in Sept 2025. No criminal charges." 
+  },
+  "progressionConditions": [
+    "Escalation/Approval required for non-material Adverse News (REP tag).", 
+    "Verification of Legal Structure, UBO, and Tax Compliance for Cayman Islands LLCs.", 
+    "Clearance of Internal Watchlist (IWL) screening." 
+  ],
+  "graphData_EntityStructure": {
+    "type": "Network/Sankey Graph",
+    "description": "Render a relational graph showing the flow of control.",
+    "nodes": ["Banjo Yamauchi", "Yamauchi-No.10 Family Office", "WK 1 LLC (Cayman)", "WK 2 LLC (Cayman)", "WK 3 LLC (Cayman)", "Toyo Construction (Target)"],
+    "flow": "Yamauchi -> YFO -> (Splits into 3 Cayman LLCs) -> Aggregates to 27% in Toyo Construction." 
+  },
+  "graphData_WealthTimeline": {
+    "type": "Timeline/Step Chart",
+    "description": "Render a horizontal timeline showing wealth progression.",
+    "events": [
+      { "year": "1889-2002", "event": "Wealth Generation: Nintendo founded/scaled by grandfather Hiroshi Yamauchi." },
+      { "year": "2013", "event": "Inheritance: Inherited ~3% of Nintendo stock upon Hiroshi's passing." },
+      { "year": "2020", "event": "Institutionalization: Founded Yamauchi-No.10 Family Office." },
+      { "year": "Present", "event": "Diversification: Managing ~$1.5B AUM in VC/PE." }
+    ]
+  }
+}
